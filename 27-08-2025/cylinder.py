@@ -1,0 +1,10 @@
+radius=10
+height=20
+pi=3.14
+volume=3.14*10*10*20
+print(volume)
+tsa=2*pi*radius*radius*(height+radius)
+print(tsa)
+a=4/3
+sphere=a*pi*radius*radius*radius
+print(sphere)
